@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+main {
+  flex: 1;           /* Prend tout l'espace disponible */
+  min-height: 80vh;  /* Minimum 80% */
+  overflow-y: auto;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 2rem;
+  background-color: orange;
+  color: white;
+  padding: 1rem 0;
+}
