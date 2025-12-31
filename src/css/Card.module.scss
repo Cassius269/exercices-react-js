@@ -1,0 +1,19 @@
+article {
+    background-color: rgb(255, 138, 4);
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 4rem;
+    padding: 1rem 2rem;
+    border: 5px rgb(111, 206, 230) solid;
+    p {
+        text-align: center;
+    }
+}
+
+.title {
+    background-color: rgb(255, 255, 255);
+    padding: 1rem;
+}

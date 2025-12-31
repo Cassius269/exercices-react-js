@@ -1,5 +1,7 @@
+import '../css/Footer.module.scss'; // Import du module SCSS du footer
+
 const Footer = () => {
-    const date = new Date;
+    const date = new Date();
 
     return (
         <footer>
